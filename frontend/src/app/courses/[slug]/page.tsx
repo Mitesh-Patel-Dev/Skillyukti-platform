@@ -252,7 +252,7 @@ export default function CourseDetailPage() {
                                         </Link>
                                     ) : (
                                         <Link
-                                            href={user ? `/checkout/${course.slug}` : '/login'}
+                                            href={user ? `/checkout/${course.slug}` : '/register'}
                                             className="glow-btn w-full bg-gradient-to-r from-primary-600 to-primary-500 text-white py-4 rounded-xl font-semibold flex items-center justify-center gap-2 mb-4"
                                         >
                                             Enroll Now
